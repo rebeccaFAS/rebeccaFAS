@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👋 Hi there, i'm Rebecca!
 
 <!--
 **rebeccaFAS/rebeccaFAS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +13,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+- 🎓 BSc Electronic Engineering 2020-2023
+- 🎓 MSc Electronic Devices and Systems started in 2023 work in progress...
+-  I want to learn by doing pr
 -->
